@@ -1,0 +1,10 @@
+D:\Copilot_Assignment\customer-service\src\main\java\com\example\customerservice\config\OpenApiConfig.java
+D:\Copilot_Assignment\customer-service\src\main\java\com\example\customerservice\controller\CustomerController.java
+D:\Copilot_Assignment\customer-service\src\main\java\com\example\customerservice\CustomerServiceApplication.java
+D:\Copilot_Assignment\customer-service\src\main\java\com\example\customerservice\dto\CustomerRequest.java
+D:\Copilot_Assignment\customer-service\src\main\java\com\example\customerservice\dto\CustomerResponse.java
+D:\Copilot_Assignment\customer-service\src\main\java\com\example\customerservice\entity\Customer.java
+D:\Copilot_Assignment\customer-service\src\main\java\com\example\customerservice\exception\GlobalExceptionHandler.java
+D:\Copilot_Assignment\customer-service\src\main\java\com\example\customerservice\mapper\CustomerMapper.java
+D:\Copilot_Assignment\customer-service\src\main\java\com\example\customerservice\repository\CustomerRepository.java
+D:\Copilot_Assignment\customer-service\src\main\java\com\example\customerservice\service\CustomerService.java

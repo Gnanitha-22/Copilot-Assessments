@@ -1,0 +1,10 @@
+D:\Copilot_Assignment\account-service\src\main\java\com\example\accountservice\AccountServiceApplication.java
+D:\Copilot_Assignment\account-service\src\main\java\com\example\accountservice\config\OpenApiConfig.java
+D:\Copilot_Assignment\account-service\src\main\java\com\example\accountservice\controller\AccountController.java
+D:\Copilot_Assignment\account-service\src\main\java\com\example\accountservice\dto\AccountResponse.java
+D:\Copilot_Assignment\account-service\src\main\java\com\example\accountservice\dto\OpenAccountRequest.java
+D:\Copilot_Assignment\account-service\src\main\java\com\example\accountservice\dto\TransactionRequest.java
+D:\Copilot_Assignment\account-service\src\main\java\com\example\accountservice\entity\BankAccount.java
+D:\Copilot_Assignment\account-service\src\main\java\com\example\accountservice\exception\GlobalExceptionHandler.java
+D:\Copilot_Assignment\account-service\src\main\java\com\example\accountservice\repository\AccountRepository.java
+D:\Copilot_Assignment\account-service\src\main\java\com\example\accountservice\service\AccountService.java

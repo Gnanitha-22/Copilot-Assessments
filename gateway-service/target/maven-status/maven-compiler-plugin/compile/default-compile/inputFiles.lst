@@ -1,0 +1,6 @@
+D:\Copilot_Assignment\gateway-service\src\main\java\com\example\gatewayservice\config\RouteConfig.java
+D:\Copilot_Assignment\gateway-service\src\main\java\com\example\gatewayservice\config\SwaggerConfig.java
+D:\Copilot_Assignment\gateway-service\src\main\java\com\example\gatewayservice\exception\GlobalExceptionHandler.java
+D:\Copilot_Assignment\gateway-service\src\main\java\com\example\gatewayservice\filter\JwtValidationFilter.java
+D:\Copilot_Assignment\gateway-service\src\main\java\com\example\gatewayservice\filter\LoggingFilter.java
+D:\Copilot_Assignment\gateway-service\src\main\java\com\example\gatewayservice\GatewayServiceApplication.java

@@ -1,0 +1,10 @@
+D:\Copilot_Assignment\fraud-audit-service\src\main\java\com\example\fraudauditservice\config\OpenApiConfig.java
+D:\Copilot_Assignment\fraud-audit-service\src\main\java\com\example\fraudauditservice\controller\FraudAuditController.java
+D:\Copilot_Assignment\fraud-audit-service\src\main\java\com\example\fraudauditservice\dto\AuditLogDto.java
+D:\Copilot_Assignment\fraud-audit-service\src\main\java\com\example\fraudauditservice\dto\FraudAlertDto.java
+D:\Copilot_Assignment\fraud-audit-service\src\main\java\com\example\fraudauditservice\entity\AuditLog.java
+D:\Copilot_Assignment\fraud-audit-service\src\main\java\com\example\fraudauditservice\entity\FraudAlert.java
+D:\Copilot_Assignment\fraud-audit-service\src\main\java\com\example\fraudauditservice\FraudAuditServiceApplication.java
+D:\Copilot_Assignment\fraud-audit-service\src\main\java\com\example\fraudauditservice\repository\AuditLogRepository.java
+D:\Copilot_Assignment\fraud-audit-service\src\main\java\com\example\fraudauditservice\repository\FraudAlertRepository.java
+D:\Copilot_Assignment\fraud-audit-service\src\main\java\com\example\fraudauditservice\service\FraudAuditService.java

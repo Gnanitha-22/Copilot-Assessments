@@ -1,0 +1,10 @@
+com\example\customerservice\dto\CustomerResponse.class
+com\example\customerservice\service\CustomerService.class
+com\example\customerservice\CustomerServiceApplication.class
+com\example\customerservice\entity\Customer$KycStatus.class
+com\example\customerservice\dto\CustomerRequest.class
+com\example\customerservice\mapper\CustomerMapper.class
+com\example\customerservice\entity\Customer.class
+com\example\customerservice\repository\CustomerRepository.class
+com\example\customerservice\controller\CustomerController.class
+com\example\customerservice\exception\GlobalExceptionHandler.class

@@ -1,0 +1,9 @@
+com\example\fraudauditservice\entity\AuditLog.class
+com\example\fraudauditservice\controller\FraudAuditController.class
+com\example\fraudauditservice\service\FraudAuditService.class
+com\example\fraudauditservice\entity\FraudAlert.class
+com\example\fraudauditservice\dto\FraudAlertDto.class
+com\example\fraudauditservice\repository\AuditLogRepository.class
+com\example\fraudauditservice\repository\FraudAlertRepository.class
+com\example\fraudauditservice\FraudAuditServiceApplication.class
+com\example\fraudauditservice\dto\AuditLogDto.class

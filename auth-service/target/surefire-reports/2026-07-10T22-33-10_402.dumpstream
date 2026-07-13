@@ -1,0 +1,5 @@
+# Created at 2026-07-10T22:33:11.564
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Copilot_Assignment\auth-service\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
